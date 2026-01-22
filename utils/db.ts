@@ -1,7 +1,7 @@
 import { MongoClient } from "mongodb";
 
+// if generado por IA para resolver problema de despliegue en DENO
 if (Deno.env.get("DENO_DEPLOYMENT_ID") === undefined) {
-  // Local development only (.env)
   await import("jsr:@std/dotenv/load");
 }
 

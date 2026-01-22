@@ -11,7 +11,7 @@ export const handler: Handlers = {
     const { id } = ctx.params;
 
     if (!ObjectId.isValid(id)) {
-      console.warn("⚠️ ID inválido recibido:", id);
+      console.warn("ID inválido recibido:", id);
       return ctx.renderNotFound();
     }
 
@@ -41,7 +41,7 @@ export default function IncidenciaPage(
         </p>
       </header>
 
-      {/* Panel de información de la incidencia */}
+      {}
       <section class="sn-card">
         <h2 class="sn-section-title">Detalles de la incidencia</h2>
 
@@ -91,12 +91,12 @@ export default function IncidenciaPage(
         </div>
       </section>
 
-      {/* Tareas de la incidencia */}
+      {}
       <section class="sn-card">
         <TareasIncidencia incidenciaId={id} />
       </section>
 
-      {/* Audit Log */}
+      {}
       <section class="sn-card">
         <AuditLog incidenciaId={id} />
       </section>

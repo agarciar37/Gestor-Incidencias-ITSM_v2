@@ -17,17 +17,16 @@ export default function Header() {
 
       <div class="sn-hero">
         <div>
-          <div class="sn-badge">🧾 Plataforma ITSM</div>
+          <div class="sn-badge">Plataforma ITSM</div>
           <h1 class="sn-title">Panel de control de incidencias</h1>
           <p class="sn-subtitle">
             Supervisa, prioriza y da seguimiento al ciclo de vida de las incidencias,
-            replicando el comportamiento de una herramienta ITSM como ServiceNow.
+            simulando el comportamiento de una herramienta ITSM como ServiceNow.
           </p>
         </div>
         <div class="sn-hero-card">
           <p class="sn-hero-label">Centro de operaciones</p>
           <p class="sn-hero-value">Incidencias bajo control</p>
-          <p class="sn-hero-meta">Última actualización: hace 2 min</p>
         </div>
       </div>
     </header>

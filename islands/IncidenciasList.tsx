@@ -112,7 +112,7 @@ export default function IncidenciasList({ incidencias }: Props) {
               const oid = i._id?.toString();
 
               if (!oid || !/^[0-9a-fA-F]{24}$/.test(oid)) {
-                console.error("⚠️ ID de incidencia inválido:", i);
+                console.error("ID de incidencia inválido:", i);
                 return (
                   <li class={getPrioridadClase(i.prioridad)} key={i.titulo}>
                     <div class="inc-card-header">

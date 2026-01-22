@@ -17,8 +17,7 @@ export default function InfoAside() {
         <li>Registra la prioridad en función del impacto y la urgencia.</li>
       </ul>
       <div class="aside-footer">
-        <span>SLA configurado</span>
-        <span>3 recordatorios activos</span>
+        <span>SLA configurado</span> {/*Los SLA no están implementados, he añadido eso por la apariencia a SN y para comentarlo en la DEMO*/}
       </div>
     </aside>
   );
